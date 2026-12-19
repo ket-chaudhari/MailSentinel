@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+token.json
+credentials.json
+client_secret*.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+*.log
+.DS_Store
+
+backend/ml/data/phishing_email.csv
